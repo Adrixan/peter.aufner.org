@@ -78,7 +78,6 @@
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
     --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
     --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
-    --shadow-glow: 0 0 20px rgb(74 222 128 / 0.15);
 
     /* Brand monogram: "PA" in a hexagon (BRANDING.md, Logo Concepts) */
     --shape-hexagon: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0% 50%);
@@ -333,15 +332,12 @@ pre code {
 }
 
 /* ===================================
-   Glass Panel Effect
+   Panel (flat Deep Slate; glass only on overlays: header, mobile menu)
    =================================== */
-.glass-panel {
-    background: linear-gradient(135deg, rgb(30 30 30 / 0.8), rgb(30 30 30 / 0.6));
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+.panel {
+    background-color: var(--color-bg-secondary);
     border: 1px solid rgb(74 222 128 / 0.1);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-glow);
 }
 
 /* ===================================
@@ -746,13 +742,7 @@ pre code {
     font-weight: var(--font-weight-bold);
     line-height: var(--line-height-tight);
     margin-bottom: var(--space-4);
-    background: linear-gradient(135deg,
-            var(--color-text-primary) 0%,
-            var(--color-accent-primary) 50%,
-            var(--color-accent-secondary) 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: var(--color-text-primary);
 }
 
 @media (max-width: 768px) {
@@ -824,7 +814,6 @@ pre code {
     border-radius: var(--radius-full);
     object-fit: cover;
     border: 3px solid rgb(74 222 128 / 0.3);
-    box-shadow: var(--shadow-glow);
 }
 
 @media (min-width: 1024px) {
@@ -832,30 +821,6 @@ pre code {
         width: 350px;
         height: 350px;
     }
-}
-
-/* Hero Decoration */
-.hero__decoration {
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 50%;
-    height: 100%;
-    pointer-events: none;
-    z-index: -1;
-}
-
-.hero__glow {
-    position: absolute;
-    top: 20%;
-    right: -20%;
-    width: 600px;
-    height: 600px;
-    background: radial-gradient(circle,
-            rgb(74 222 128 / 0.08) 0%,
-            transparent 70%);
-    border-radius: 50%;
-    filter: blur(60px);
 }
 
 /* ===================================
@@ -899,9 +864,7 @@ pre code {
     display: block;
     width: 60px;
     height: 3px;
-    background: linear-gradient(90deg,
-            var(--color-accent-primary),
-            var(--color-accent-secondary));
+    background-color: var(--color-accent-primary);
     margin: var(--space-4) auto 0;
     border-radius: var(--radius-full);
 }
@@ -1027,12 +990,6 @@ pre code {
     display: flex;
     flex-direction: column;
     padding: var(--space-6);
-    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
-}
-
-.pillar:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow-lg), var(--shadow-glow);
 }
 
 .pillar__header {
@@ -1049,7 +1006,7 @@ pre code {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, rgb(74 222 128 / 0.2), rgb(167 243 208 / 0.1));
+    background-color: rgb(74 222 128 / 0.1);
     border-radius: var(--radius-lg);
     color: var(--color-accent-primary);
 }
@@ -1072,10 +1029,7 @@ pre code {
 
 .pillar__role {
     font-size: var(--font-size-sm);
-    font-family: var(--font-family-code);
-    color: var(--color-accent-secondary);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
+    color: var(--color-text-muted);
 }
 
 .pillar__description {
@@ -1097,7 +1051,6 @@ pre code {
 
 .pillar__topic {
     font-size: var(--font-size-xs);
-    font-family: var(--font-family-code);
     color: var(--color-accent-primary);
     background-color: rgb(74 222 128 / 0.1);
     padding: var(--space-1) var(--space-2);
@@ -1425,7 +1378,6 @@ pre code {
     }
 
     .header,
-    .hero__decoration,
     .header__menu-btn,
     .skip-link {
         display: none !important;
