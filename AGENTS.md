@@ -35,8 +35,8 @@ and SVG for it, so violations fail the deploy.
   Signal Amber `#F59E0B` (sparingly).
 - Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (code). Self-hosted in `fonts/`,
   no third-party font requests. `@font-face` URLs are relative to `css/`, so they start with `../fonts/`.
-- Monogram is a hexagon with "PA" (`--shape-hexagon`, `images/favicon.svg`).
-- Dark mode only, glassmorphism panels, generous negative space.
+- Monogram is a hexagon with "PA" in flat Digital Fern, no gradient (`--shape-hexagon`, `images/favicon.svg`).
+- Dark mode only, glass only for overlays (header, mobile menu), generous negative space.
 - German UI copy, `lang="de-AT"`, so ARIA labels and alt texts are German too.
 
 ## Web platform (Peter, 2026-11-11)
