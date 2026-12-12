@@ -1,4 +1,7 @@
-# Session handoff: peter.aufner.org (2026-12-12, ui-smells release)
+# Session handoff: peter.aufner.org (2026-12-12, design items)
+
+## 2026-12-12 design items
+Design agent D1 (Peter's answers in `~/code/ui-smells-alle-bestehenden-uis-gege/docs/design-decisions.md`): audit items #11 to #13 done. Core values (`ul.about__values-list`) and pillars are spaced lists with Fern rules (title column 16rem plus text on desktop, stacked on mobile) instead of card grids (R5); PA hexagon in header, footer and `images/favicon.svg` (the only favicon file, no raster copies) flat Digital Fern without gradient (R4); AGENTS.md styleguide: monogram flat Fern, "glass only for overlays (header, mobile menu)". Copy unchanged (D31). Commit `5d49646`, merge `b601e19`; `deploy/deploy.sh --dry-run` passed; deployed directly (SSH answered), smoke test green, LIVE = `b601e19`. Note: AGENTS.md is tracked here (the audit report called it untracked).
 
 ## 2026-12-12 ui-smells release
 Release agent R1, Peter's go "Proceed with release of all ui changes for all projects": merged `fix/ui-smells-2026-12-11` (`d67a092`: flat Deep Slate panels instead of glass, hero glow blob and gradient headline removed, no portrait glow, pillar role and topic labels in body font, no hover lift on pillars, flat icon tiles and section rule) into `main` as `d3c6a42`; `deploy/deploy.sh --dry-run` passed; deployed directly (SSH answered), smoke test green, LIVE = `d3c6a42`. Fix branch deleted (was local only). Open for Peter from the audit (`~/code/ui-smells-alle-bestehenden-uis-gege/reports/peter.aufner.org.md`): monogram gradient (#11), card grids (#12), AGENTS.md styleguide line "glassmorphism panels" (#13).
@@ -17,7 +20,7 @@ alignment from 2026-11-14.
   CLAUDE.md, `plans/` marked local-only, AGENTS.md and `.agents/` in the layout, new "Legal" section (`#offenlegung`,
   `#datenschutz`). Not part of the deploy allowlist, so no deploy needed; `deploy/deploy.sh --dry-run` passes.
 - Peter chose 2026-11-16: browser support floor = Baseline Widely available (recorded in AGENTS.md).
-- LIVE: d3c6a42 (deployed 2026-12-12, ui-smells release); before that 17274cc (2026-11-15).
+- LIVE: b601e19 (deployed 2026-12-12, design items); before that d3c6a42 (ui-smells release); before that 17274cc (2026-11-15).
 
 ## Notes (low, no action needed)
 - `media/Peter.Aufner.portrait.jpg` (tracked, public repo, not deployed) still has EXIF: camera model SM-S908B and
