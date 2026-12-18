@@ -1,5 +1,8 @@
 # Session handoff: peter.aufner.org (2026-12-12, design items)
 
+## 2026-12-18: unslop wave 3 (work/unslop)
+Trajectory: headings 600 (h3 500), hero tagline and section titles 600, four `transition: all` rules replaced with explicit properties, CTA copy without the exclamation mark. `deploy/deploy.sh --dry-run` green, rendered at 390 and 1280 px; not merged, pushed or deployed (Code reviews).
+
 ## 2026-12-12 design items
 Design agent D1 (Peter's answers in `~/code/ui-smells-alle-bestehenden-uis-gege/docs/design-decisions.md`): audit items #11 to #13 done. Core values (`ul.about__values-list`) and pillars are spaced lists with Fern rules (title column 16rem plus text on desktop, stacked on mobile) instead of card grids (R5); PA hexagon in header, footer and `images/favicon.svg` (the only favicon file, no raster copies) flat Digital Fern without gradient (R4); AGENTS.md styleguide: monogram flat Fern, "glass only for overlays (header, mobile menu)". Copy unchanged (D31). Commit `5d49646`, merge `b601e19`; `deploy/deploy.sh --dry-run` passed; deployed directly (SSH answered), smoke test green, LIVE = `b601e19`. Note: AGENTS.md is tracked here (the audit report called it untracked).
 
