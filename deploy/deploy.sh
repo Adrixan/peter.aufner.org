@@ -22,6 +22,7 @@
 # No credentials in this script: authentication goes through ~/.ssh/config and the SSH key.
 
 set -euo pipefail
+umask 022  # staged files must reach the server world-readable, whatever the caller's umask (2026-12-18: 077 shipped 0600 files, nginx 403)
 
 HOST="${DEPLOY_HOST:-aufner.org}"
 REMOTE_DIR="${DEPLOY_DIR:-peter.aufner.org}"
