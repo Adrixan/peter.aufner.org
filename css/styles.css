@@ -194,7 +194,7 @@ h4,
 h5,
 h6 {
     font-family: var(--font-family-heading);
-    font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-semibold);
     line-height: var(--line-height-tight);
     color: var(--color-text-primary);
     margin-bottom: var(--space-4);
@@ -210,6 +210,7 @@ h2 {
 
 h3 {
     font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-medium);
 }
 
 h4 {
@@ -530,7 +531,7 @@ pre code {
     height: 2px;
     background-color: var(--color-text-primary);
     border-radius: 1px;
-    transition: all var(--transition-fast);
+    transition: background-color var(--transition-fast), transform var(--transition-fast), opacity var(--transition-fast);
 }
 
 @media (min-width: 768px) {
@@ -622,7 +623,7 @@ pre code {
     border: 2px solid transparent;
     border-radius: var(--radius-md);
     cursor: pointer;
-    transition: all var(--transition-fast);
+    transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
     white-space: nowrap;
 }
 
@@ -737,7 +738,7 @@ pre code {
 
 .hero__tagline {
     font-size: var(--font-size-5xl);
-    font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-semibold);
     line-height: var(--line-height-tight);
     margin-bottom: var(--space-4);
     color: var(--color-text-primary);
@@ -851,7 +852,7 @@ pre code {
 
 .section__title {
     font-size: var(--font-size-4xl);
-    font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-semibold);
     color: var(--color-text-primary);
     margin-bottom: var(--space-2);
     position: relative;
@@ -1166,7 +1167,7 @@ pre code {
     border: 1px solid rgb(74 222 128 / 0.1);
     border-radius: var(--radius-md);
     text-decoration: none;
-    transition: all var(--transition-fast);
+    transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
 }
 
 .contact__social-link:hover {
@@ -1244,7 +1245,7 @@ pre code {
     border: 1px solid rgb(74 222 128 / 0.1);
     border-radius: var(--radius-md);
     text-decoration: none;
-    transition: all var(--transition-fast);
+    transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
     color: var(--color-accent-primary);
     font-weight: var(--font-weight-medium);
 }
